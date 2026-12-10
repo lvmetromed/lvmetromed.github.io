@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171311">
+<title>METROMED — Rising Together 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--black:#090807;--taupe:#382e2a;--espresso:#503528;--bronze:#98714e;--gilded:#d2a66c;--champagne:#f8efd9;--cream:#eee2cb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--black);color:var(--champagne);font-family:Montserrat,Arial,sans-serif}
+a{color:inherit}
+.hero{min-height:100svh;display:grid;place-items:center;padding:28px 18px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 20%,#765638 0%,#33251e 42%,#100d0b 78%)}
+.hero:before,.hero:after{content:"";position:absolute;inset:0;pointer-events:none}
+.hero:before{opacity:.22;background-image:radial-gradient(#f4d9a8 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(to bottom,black,transparent 90%)}
+.hero:after{border:1px solid rgba(210,166,108,.45);inset:15px;max-width:900px;margin:auto;pointer-events:none}
+.hero-inner{position:relative;z-index:1;text-align:center;width:min(100%,760px);padding:35px 12px}
+.kicker{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--champagne)}
+.script{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;font-size:clamp(76px,16vw,150px);line-height:.72;letter-spacing:-.055em;margin:38px 0 20px;color:#fff3dc;text-shadow:0 5px 24px #1c1008}
+.script span{display:block}
+.event-label{font-family:"Cormorant Garamond",serif;font-size:18px;letter-spacing:.13em;text-transform:uppercase;color:#f4d7a9}
+.rule{height:1px;width:68px;background:var(--gilded);margin:27px auto}
+.tagline{font-family:"Cormorant Garamond",serif;font-size:clamp(17px,3.5vw,25px);line-height:1.45;letter-spacing:.09em;text-transform:uppercase}
+.hero-date{font-size:13px;font-weight:600;letter-spacing:.18em;line-height:1.9;margin-top:25px}
+.hero-venue{font-size:11px;letter-spacing:.12em;line-height:1.8}
+.palette-note{font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:#e6d1b2;margin-top:23px}
+.scroll-link{display:inline-block;margin-top:27px;text-decoration:none;border:1px solid var(--gilded);padding:13px 22px;font-size:9px;letter-spacing:.2em;text-transform:uppercase;transition:.25s}
+.scroll-link:hover{background:var(--gilded);color:var(--black)}
+section{padding:76px 20px}
+.section-wrap{max-width:850px;margin:auto;text-align:center}
+.eyebrow{font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:var(--gilded)}
+h2{font-family:"Cormorant Garamond",serif;font-size:clamp(38px,8vw,58px);font-weight:500;margin:13px 0 18px;color:var(--champagne)}
+.intro{max-width:650px;margin:0 auto;color:#d9c9b0;font-family:"Cormorant Garamond",serif;font-size:22px;line-height:1.55}
+.video-section{background:#17120f}
+.video-frame{max-width:380px;margin:32px auto 0;border:1px solid rgba(210,166,108,.55);padding:7px;background:#080706;box-shadow:0 20px 70px #0009}
+.video-frame video{display:block;width:100%;height:auto;max-height:75vh;background:#090807}
+.video-hint{font-size:10px;color:#bca98e;letter-spacing:.08em;margin-top:12px}
+.details{background:linear-gradient(135deg,#211a16,#38271e 55%,#211813)}
+.detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:34px auto 0;text-align:left}
+.detail-card{border:1px solid rgba(210,166,108,.35);padding:22px;background:#100d0b55}
+.detail-card .label{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--gilded);margin-bottom:10px}
+.detail-card .value{font-family:"Cormorant Garamond",serif;font-size:23px;line-height:1.25}
+.detail-card .sub{font-size:11px;color:#d5c4aa;line-height:1.7;margin-top:7px}
+.schedule{background:#0d0b09}
+.timeline{max-width:650px;margin:34px auto 0;text-align:left}
+.item{display:grid;grid-template-columns:145px 1fr;gap:20px;padding:21px 8px;border-bottom:1px solid #98714e55}
+.time{font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--gilded);padding-top:6px}
+.activity{font-family:"Cormorant Garamond",serif;font-size:24px;line-height:1.2}
+.note{font-size:11px;color:#bfae96;margin-top:5px;line-height:1.6}
+.location{background:var(--champagne);color:#2c211a}
+.location h2{color:#4e3829}
+.location .eyebrow{color:#8d6542}
+.location p{font-size:13px;line-height:1.8;color:#5d4b3b}
+.map-btn{display:inline-block;margin-top:17px;background:#3a2b22;color:var(--champagne);padding:14px 22px;text-decoration:none;font-size:9px;letter-spacing:.18em;text-transform:uppercase}
+.countdown{background:#17120f}
+.clock{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:30px 0}
+.clock div{min-width:75px;border:1px solid #98714e88;padding:15px 10px}
+.clock strong{display:block;font-family:"Cormorant Garamond",serif;font-size:34px;font-weight:500;color:var(--gilded)}
+.clock span{font-size:8px;letter-spacing:.18em;color:#d9c9b0}
+footer{text-align:center;padding:34px 18px 45px;background:#080706;color:#b99a72;font-size:9px;letter-spacing:.2em;line-height:2}
+@media(max-width:560px){section{padding:60px 18px}.detail-grid{grid-template-columns:1fr}.item{grid-template-columns:105px 1fr;gap:12px}.activity{font-size:21px}.hero:after{inset:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <div class="kicker">METROMED DISTRIBUTORS, INC.</div>
+    <div class="script"><span>Rising</span><span>Together</span></div>
+    <div class="event-label">A 2026 Christmas Celebration</div>
+    <div class="rule"></div>
+    <div class="tagline">Celebrating Our Journey,<br>Honoring Our People,<br>&amp; Embracing the Future</div>
+    <div class="rule"></div>
+    <div class="hero-date">DECEMBER 19, 2026 · SATURDAY</div>
+    <div class="hero-venue">THE NEW METROMED BUILDING<br>1472 QUEZON AVENUE · DILIMAN · QUEZON CITY</div>
+    <div class="palette-note">Charcoal Black · Espresso · Bronze · Gilded · Champagne</div>
+    <a class="scroll-link" href="#invitation">Open Invitation</a>
+  </div>
+</header>
+
+<section class="video-section" id="invitation">
+  <div class="section-wrap">
+    <div class="eyebrow">A SPECIAL INVITATION</div>
+    <h2>Save the Date</h2>
+    <p class="intro">Join us as we celebrate our journey, honor the people behind our success, and welcome a new chapter in our company’s story.</p>
+    <div class="video-frame">
+      <video controls playsinline preload="metadata" poster="">
+        <source src="invitation.mp4" type="video/mp4">
+        Your browser does not support the video. Please use the event details below.
+      </video>
+    </div>
+    <p class="video-hint">Tap play to watch the official event invitation.</p>
+  </div>
+</section>
+
+<section class="details">
+  <div class="section-wrap">
+    <div class="eyebrow">THE ESSENTIALS</div>
+    <h2>Event Details</h2>
+    <div class="detail-grid">
+      <div class="detail-card"><div class="label">Date</div><div class="value">December 19, 2026</div><div class="sub">Saturday</div></div>
+      <div class="detail-card"><div class="label">Venue</div><div class="value">The New Metromed Building</div><div class="sub">1472 Quezon Avenue, Diliman, Quezon City</div></div>
+      <div class="detail-card"><div class="label">Dress Code</div><div class="value">Semi-formal</div><div class="sub">Charcoal Black · Taupe Brown · Espresso · Bronze · Gilded · Champagne</div></div>
+      <div class="detail-card"><div class="label">Celebration</div><div class="value">Building Inauguration &amp; Christmas Celebration</div><div class="sub">A day to celebrate our people, milestones, and future.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="schedule">
+  <div class="section-wrap">
+    <div class="eyebrow">DECEMBER 19, 2026</div>
+    <h2>Program Schedule</h2>
+    <div class="timeline">
+      <div class="item"><div class="time">2:30 PM</div><div><div class="activity">Guest Arrival &amp; Registration</div></div></div>
+      <div class="item"><div class="time">3:00 PM</div><div><div class="activity">New Building Inauguration &amp; Blessing</div></div></div>
+      <div class="item"><div class="time">IMMEDIATELY AFTER</div><div><div class="activity">Official Corporate Pictorial &amp; Video Shoot</div></div></div>
+      <div class="item"><div class="time">5:00 PM ONWARDS</div><div><div class="activity">Christmas Celebration &amp; Official Program Proper</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="location">
+  <div class="section-wrap">
+    <div class="eyebrow">WE LOOK FORWARD TO SEEING YOU</div>
+    <h2>Find Our New Home</h2>
+    <p><strong>THE NEW METROMED BUILDING</strong><br>1472 Quezon Avenue, Diliman, Quezon City</p>
+    <a class="map-btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=1472+Quezon+Avenue+Diliman+Quezon+City">Open in Google Maps</a>
+  </div>
+</section>
+
+<section class="countdown">
+  <div class="section-wrap">
+    <div class="eyebrow">THE COUNTDOWN BEGINS</div>
+    <h2>Until We Celebrate</h2>
+    <div class="clock">
+      <div><strong id="days">—</strong><span>DAYS</span></div>
+      <div><strong id="hours">—</strong><span>HOURS</span></div>
+      <div><strong id="minutes">—</strong><span>MINUTES</span></div>
+      <div><strong id="seconds">—</strong><span>SECONDS</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  METROMED DISTRIBUTORS, INC.<br>
+  RISING TOGETHER · 2026<br>
+  CELEBRATING OUR JOURNEY. EMBRACING OUR FUTURE.
+</footer>
+<script>
+(function(){
+  const target = new Date("2026-12-19T14:30:00+08:00").getTime();
+  const ids = ["days","hours","minutes","seconds"];
+  function tick(){
+    let diff = Math.max(0,target-Date.now());
+    const vals = [
+      Math.floor(diff/86400000),
+      Math.floor((diff%86400000)/3600000),
+      Math.floor((diff%3600000)/60000),
+      Math.floor((diff%60000)/1000)
+    ];
+    ids.forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,"0"));
+  }
+  tick(); setInterval(tick,1000);
+})();
+</script>
+</body>
+</html>
